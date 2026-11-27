@@ -96,11 +96,11 @@ dev = [
 soulbrowser = "soulbrowser.__main__:main"
 
 [project.urls]
-Homepage = "https://github.com/vikrant-project/soulbrowser"
-Documentation = "https://github.com/vikrant-project/soulbrowser#readme"
-Repository = "https://github.com/vikrant-project/soulbrowser"
-Issues = "https://github.com/vikrant-project/soulbrowser/issues"
-Changelog = "https://github.com/vikrant-project/soulbrowser/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/dreamagent-xyz/soulbrowser"
+Documentation = "https://github.com/dreamagent-xyz/soulbrowser#readme"
+Repository = "https://github.com/dreamagent-xyz/soulbrowser"
+Issues = "https://github.com/dreamagent-xyz/soulbrowser/issues"
+Changelog = "https://github.com/dreamagent-xyz/soulbrowser/blob/main/CHANGELOG.md"
 
 [tool.hatch.version]
 path = "soulbrowser/_version.py"

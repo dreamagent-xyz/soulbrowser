@@ -58,7 +58,7 @@ pip3 install soulbrowser
 ## From Source
 
 ```bash
-git clone https://github.com/vikrant-project/soulbrowser.git
+git clone https://github.com/dreamagent-xyz/soulbrowser.git
 cd soulbrowser
 pip install -e .
 ```

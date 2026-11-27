@@ -103,7 +103,7 @@ soulbrowser/
 
 ## Questions?
 
-- Open a [Discussion](https://github.com/vikrant-project/soulbrowser/discussions)
+- Open a [Discussion](https://github.com/dreamagent-xyz/soulbrowser/discussions)
 - Email: soulbrowser@soulbrowser.dev
 
 Thank you for contributing!

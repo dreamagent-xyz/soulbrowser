@@ -12,8 +12,8 @@
 <p align="center">
   <a href="https://pypi.org/project/soulbrowser/"><img src="https://img.shields.io/pypi/v/soulbrowser?color=blue" alt="PyPI"></a>
   <a href="https://www.npmjs.com/package/soulbrowser"><img src="https://img.shields.io/npm/v/soulbrowser?color=green" alt="npm"></a>
-  <a href="https://github.com/vikrant-project/soulbrowser/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="License"></a>
-  <a href="https://github.com/vikrant-project/soulbrowser/stargazers"><img src="https://img.shields.io/github/stars/vikrant-project/soulbrowser?style=social" alt="Stars"></a>
+  <a href="https://github.com/dreamagent-xyz/soulbrowser/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="License"></a>
+  <a href="https://github.com/dreamagent-xyz/soulbrowser/stargazers"><img src="https://img.shields.io/github/stars/dreamagent-xyz/soulbrowser?style=social" alt="Stars"></a>
 </p>
 
 ---
@@ -73,15 +73,15 @@ Soul Browser is the most advanced privacy-focused browser automation tool, combi
 
 ```bash
 # Basic installation
-pip install git+https://github.com/vikrant-project/soulbrowser.git
+pip install git+https://github.com/dreamagent-xyz/soulbrowser.git
 
 # With all features
-pip install git+https://github.com/vikrant-project/soulbrowser.git[all]
+pip install git+https://github.com/dreamagent-xyz/soulbrowser.git[all]
 
 # Specific features
-pip install git+https://github.com/vikrant-project/soulbrowser.git[geoip]     # GeoIP for timezone/locale detection
-pip install git+https://github.com/vikrant-project/soulbrowser.git[web3]      # Web3/cryptocurrency features
-pip install git+https://github.com/vikrant-project/soulbrowser.git[ai]        # AI features
+pip install git+https://github.com/dreamagent-xyz/soulbrowser.git[geoip]     # GeoIP for timezone/locale detection
+pip install git+https://github.com/dreamagent-xyz/soulbrowser.git[web3]      # Web3/cryptocurrency features
+pip install git+https://github.com/dreamagent-xyz/soulbrowser.git[ai]        # AI features
 ```
 
 ### Node.js
@@ -329,8 +329,8 @@ Use against financial, banking, healthcare, or government authentication systems
 ## 📞 Support
 
 - 📧 Email: soulbrowser@soulbrowser.dev
-- 🐛 Issues: [GitHub Issues](https://github.com/vikrant-project/soulbrowser/issues)
-- 💬 Discussions: [GitHub Discussions](https://github.com/vikrant-project/soulbrowser/discussions)
+- 🐛 Issues: [GitHub Issues](https://github.com/dreamagent-xyz/soulbrowser/issues)
+- 💬 Discussions: [GitHub Discussions](https://github.com/dreamagent-xyz/soulbrowser/discussions)
 
 ---
 

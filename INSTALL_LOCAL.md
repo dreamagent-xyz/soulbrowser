@@ -6,12 +6,12 @@ Since Soul Browser is not yet published to PyPI, install directly from the repos
 
 ### Option 1: Install from GitHub URL
 ```bash
-pip install git+https://github.com/vikrant-project/soulbrowser.git
+pip install git+https://github.com/dreamagent-xyz/soulbrowser.git
 ```
 
 ### Option 2: Install from cloned repo
 ```bash
-git clone https://github.com/vikrant-project/soulbrowser.git
+git clone https://github.com/dreamagent-xyz/soulbrowser.git
 cd soulbrowser
 pip install -e .
 ```
@@ -19,7 +19,7 @@ pip install -e .
 ### With extras (optional features)
 ```bash
 # From GitHub
-pip install "git+https://github.com/vikrant-project/soulbrowser.git#egg=soulbrowser[all]"
+pip install "git+https://github.com/dreamagent-xyz/soulbrowser.git#egg=soulbrowser[all]"
 
 # From local clone
 pip install -e ".[all]"

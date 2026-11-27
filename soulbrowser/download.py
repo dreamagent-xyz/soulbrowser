@@ -65,7 +65,7 @@ def _show_welcome() -> None:
     sys.stderr.write("  ║  ✓ DNS-over-HTTPS encryption                              ║\n")
     sys.stderr.write("  ║  ✓ Performance optimization                               ║\n")
     sys.stderr.write("  ╠═══════════════════════════════════════════════════════════╣\n")
-    sys.stderr.write("  ║  GitHub: https://github.com/vikrant-project/soulbrowser   ║\n")
+    sys.stderr.write("  ║  GitHub: https://github.com/dreamagent-xyz/soulbrowser   ║\n")
     sys.stderr.write("  ╚═══════════════════════════════════════════════════════════╝\n")
     sys.stderr.write("\n")
     
